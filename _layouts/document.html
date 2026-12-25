@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  {% assign title = page.title | append: " · Sielto" -%}
+  {% include head.html title=title %}</head>
+<body>
+<header class="bar">
+  <div class="width">
+    <a class="home" href="{{ page.home }}"><img src="/img/wordmark.webp" width="844" height="345" alt="Sielto"></a>
+    {% include languages.html %}  </div>
+</header>
+<main class="width document">
+{{ content | replace: "sieltoapp@gmail.com", '<a href="mailto:sieltoapp@gmail.com">sieltoapp@gmail.com</a>' }}
+</main>
+</body>
+</html>

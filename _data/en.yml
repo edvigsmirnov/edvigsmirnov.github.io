@@ -1,0 +1,76 @@
+language: Language
+title: "Sielto: a simple space for complicated money"
+description: Plan what you have to pay, and see what you can actually spend. A budget app for Android, Windows and Linux, with no account and no tracking.
+motto: A simple space for complicated money
+promise: Plan what you have to pay, and see what you can actually spend.
+
+screens:
+  computer: "Sielto on a computer: the Dashboard with €1,186.90 left to spend, the Feed of payments and the Calendar, side by side."
+  phone: "Sielto on a phone: the Dashboard with €1,186.90 left to spend."
+
+answer:
+  title: How much can I actually spend?
+  text: "Sielto takes the money you have, subtracts everything you’ve planned to pay, including the bills that only land at the end of the month, and shows you what’s left. It doesn’t connect to your bank: you enter every figure yourself."
+
+views:
+  title: See where the money goes
+  items:
+    - screen: phone-feed
+      title: Feed
+      text: Every payment and income in date order, past and planned. A red line shows where the money would run out.
+      alt: "The Feed: payments by date, the paid ones with a filled circle."
+    - screen: phone-calendar
+      title: Calendar
+      text: Day, week, month and year, with weekends and days of heavy spending marked. Public holidays for 204 countries are built in.
+      alt: "The Calendar: a month with income in green and spending in red on each day."
+    - screen: phone-analytics
+      title: Analytics
+      text: Where the money went, by category or by name, over any range of dates.
+      alt: "Analytics: a ring chart of spending by category, with rent as the largest part."
+
+types:
+  title: Three ways to budget
+  text: Each budget lives in its own Space, so home, a trip and freelance work don’t get mixed up.
+  items:
+    - title: Regular income
+      text: For a household with a salary or a stipend. Plans from one payday to the next.
+    - title: Flow
+      text: For irregular income or savings. Start from the money you have now and see how far it goes.
+    - title: Budget
+      text: For a trip, a renovation or another goal. Set an amount, a date or both, and see whether you’re staying within it.
+
+privacy:
+  title: Your money, your device
+  policy: Privacy policy
+  items:
+    - title: No account
+      text: No email, no phone number, no ads and no tracking. Even your name is optional.
+    - title: Encrypted and offline
+      text: Everything lives in an encrypted database on your device. You can lock the app with a PIN or biometrics.
+    - title: Shared only if you choose
+      text: A Space set to Cloud syncs between your devices and the people you invite. The server can read the Spaces you put there.
+
+download:
+  title: Download
+  text: In English, German and Russian. Free for any noncommercial use.
+  portable: Without installing
+  details: Installation in detail
+  versions: All versions
+  android:
+    systems: Android 7 or newer
+    button: Download for Android
+    hint: If Android says that your browser isn’t allowed to install apps, open the settings it offers and allow it.
+  windows:
+    systems: Windows 10 and 11
+    button: Download for Windows
+    hint: "If Windows shows “Windows protected your PC”, choose <b>More info</b>, then <b>Run anyway</b>. Sielto has no paid signing certificate."
+  linux:
+    systems: "64-bit Intel and AMD: Ubuntu 22.04, Mint 21, Debian 12, Fedora 36 or newer"
+    hint: "Then run this in the folder with the file:"
+    others: Other systems
+
+footer:
+  manual: Manual
+  discussions: Questions and ideas
+  source: Source code
+  about: Made by Edvig Smirnov. “Sielto” means “chosen” in an Italian dialect.

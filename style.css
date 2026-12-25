@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light dark;
+  --night: #213627;
+  --leaf: #bdc9a7;
+  --canvas: #eef1ea;
+  --surface: #f5f7f1;
+  --card: #ffffff;
+  --ink: #2b2f28;
+  --ink-heading: #243226;
+  --ink-secondary: rgb(43 47 40 / 0.78);
+  --border: rgb(43 47 40 / 0.15);
+  --accent: var(--night);
+  --accent-on: var(--leaf);
+  --link: #44704a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #131813;
+    --surface: #171d18;
+    --card: #1e251f;
+    --ink: #e3eae0;
+    --ink-heading: #eef3ec;
+    --ink-secondary: #a9b5a6;
+    --border: rgb(227 234 224 / 0.16);
+    --accent: var(--leaf);
+    --accent-on: var(--night);
+    --link: #a8cfad;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--link); text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { color: var(--ink-heading); line-height: 1.2; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); text-align: center; }
+h3 { font-size: 1.2rem; }
+p { margin: 0.6rem 0 0; text-wrap: pretty; }
+
+.width { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+.lead { max-width: 40rem; margin: 1rem auto 0; text-align: center; font-size: 1.15rem; color: var(--ink-secondary); }
+section { padding-block: clamp(3rem, 8vw, 5.5rem) 0; }
+
+/* The band keeps the welcome screen's colours in both themes. */
+.hero { background: var(--night); color: var(--leaf); text-align: center; padding-bottom: clamp(7rem, 22vw, 17rem); }
+.hero a { color: var(--leaf); }
+.hero :focus-visible { outline-color: var(--leaf); }
+.languages { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 1.2rem; padding-block: 1rem; }
+.languages a { padding: 0.3rem 0.2rem; }
+.wordmark { width: min(24rem, 78vw); margin: 0 auto; }
+.hero h1 { color: var(--leaf); font-size: clamp(1.7rem, 5vw, 2.7rem); font-weight: 600; margin-top: 0.8rem; }
+.hero p { font-size: 1.15rem; margin-top: 0.9rem; }
+
+.button {
+  display: inline-block; padding: 0.7rem 1.2rem; border-radius: 0.9rem;
+  background: var(--accent); color: var(--accent-on); font-weight: 600; text-decoration: none;
+}
+.hero .button { background: var(--leaf); color: var(--night); margin-top: 1.8rem; }
+.button:hover { text-decoration: underline; }
+
+.screens { position: relative; margin-top: calc(-1 * clamp(5.5rem, 19vw, 14.5rem)); padding-right: 8%; }
+.screens img { filter: drop-shadow(0 0.8rem 1.6rem rgb(0 0 0 / 0.28)); }
+.screens .phone { position: absolute; right: 0; bottom: -2rem; width: 21%; }
+.screens .phone img { width: 100%; }
+
+/* A computer screen is unreadable at phone width, so the phone picture stands alone. */
+@media (max-width: 40rem) {
+  .hero { padding-bottom: 15rem; }
+  .screens { margin-top: -12.5rem; padding-right: 0; }
+  .screens .computer { display: none; }
+  .screens .phone { position: static; width: min(17rem, 80%); margin: 0 auto; }
+}
+
+.columns { display: grid; gap: 1.5rem; margin-top: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 1.2rem; padding: 1.5rem; text-align: center; }
+.shot { text-align: center; }
+.shot img { width: min(17rem, 80%); margin: 0 auto 1.4rem; border: 1px solid var(--border); border-radius: 1rem; }
+.shot p, .card p { color: var(--ink-secondary); }
+
+.download .button { margin-top: 1.1rem; }
+.download ul { list-style: none; margin: 1rem 0 0; padding: 0; }
+.download li { padding-block: 0.2rem; }
+code { font-size: 0.86em; overflow-wrap: anywhere; }
+code span { white-space: nowrap; }
+.after { text-align: center; margin-top: 1.8rem; }
+
+footer { margin-top: clamp(3.5rem, 9vw, 6rem); border-top: 1px solid var(--border); background: var(--canvas); padding-block: 2rem; text-align: center; }
+footer ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.6rem; list-style: none; margin: 0; padding: 0; }
+footer a { display: inline-block; padding-block: 0.25rem; }
+footer p { color: var(--ink-secondary); font-size: 0.95rem; }
+
+/* The privacy pages. */
+.bar { background: var(--night); }
+.bar .width { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; padding-block: 0.6rem; }
+.bar a { color: var(--leaf); }
+.bar :focus-visible { outline-color: var(--leaf); }
+.bar .home img { width: clamp(6rem, 30vw, 8rem); }
+.bar .languages { padding-block: 0; }
+.document { max-width: 44rem; padding-block: clamp(2rem, 6vw, 3.5rem) clamp(3rem, 8vw, 5rem); }
+/* The smallest size keeps the longest Russian word on a 320 px screen. */
+.document h1 { font-size: clamp(1.45rem, 7vw, 2.5rem); }
+.document h2 { font-size: 1.4rem; text-align: left; margin-top: 2.4rem; }
+.document p, .document ul { margin: 0.9rem 0 0; }
+.document li { margin-top: 0.4rem; }

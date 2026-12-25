@@ -1,1 +1,16 @@
+# The privacy.md files are copies of PRIVACY.md and assets/privacy/ in edvigsmirnov/sielto-app: change them there.
 title: Sielto
+url: https://edvigsmirnov.github.io
+releases: https://github.com/edvigsmirnov/sielto-app/releases
+# In the order of the language links.
+languages:
+  - { code: en, name: English, home: / }
+  - { code: de, name: Deutsch, home: /de/ }
+  - { code: ru, name: Русский, home: /ru/ }
+defaults:
+  - scope: { path: "" }
+    values: { layout: document, lang: en, home: / }
+  - scope: { path: ru }
+    values: { lang: ru, home: /ru/ }
+  - scope: { path: de }
+    values: { lang: de, home: /de/ }

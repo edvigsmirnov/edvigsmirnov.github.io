@@ -1,0 +1,106 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign file = site.releases | append: "/latest/download/" -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  {% include head.html title=t.title description=t.description %}</head>
+<body>
+<header class="hero">
+  <div class="width">{% include languages.html %}</div>
+  <div class="width">
+    <img class="wordmark" src="/img/wordmark.webp" width="844" height="345" alt="Sielto">
+    <h1>{{ t.motto }}</h1>
+    <p>{{ t.promise }}</p>
+    <a class="button" href="#download">{{ t.download.title }}</a>
+  </div>
+</header>
+<main>
+  <div class="width screens">
+    {% include screen.html name="desktop" class="computer" width=1920 height=1200 alt=t.screens.computer %}
+    {% include screen.html name="phone-dashboard" class="phone" width=720 height=1474 eager=true alt=t.screens.phone %}
+  </div>
+
+  <section class="width">
+    <h2>{{ t.answer.title }}</h2>
+    <p class="lead">{{ t.answer.text }}</p>
+  </section>
+
+  <section class="width">
+    <h2>{{ t.views.title }}</h2>
+    <div class="columns">
+      {%- for view in t.views.items %}
+      <div class="shot">
+        {% include screen.html name=view.screen width=720 height=1474 alt=view.alt %}
+        <h3>{{ view.title }}</h3>
+        <p>{{ view.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="width">
+    <h2>{{ t.types.title }}</h2>
+    <p class="lead">{{ t.types.text }}</p>
+    <div class="columns">
+      {%- for type in t.types.items %}
+      <div class="card"><h3>{{ type.title }}</h3><p>{{ type.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="width">
+    <h2>{{ t.privacy.title }}</h2>
+    <div class="columns">
+      {%- for point in t.privacy.items %}
+      <div class="card"><h3>{{ point.title }}</h3><p>{{ point.text }}</p></div>
+      {%- endfor %}
+    </div>
+    <p class="after"><a href="{{ page.home }}privacy">{{ t.privacy.policy }}</a></p>
+  </section>
+
+  <section class="width" id="download">
+    <h2>{{ t.download.title }}</h2>
+    <p class="lead">{{ t.download.text }}</p>
+    <div class="columns download">
+      <div class="card">
+        <h3>Android</h3>
+        <p>{{ t.download.android.systems }}</p>
+        <a class="button" href="{{ file }}sielto-app.apk">{{ t.download.android.button }}</a>
+        <p>{{ t.download.android.hint }}</p>
+      </div>
+      <div class="card">
+        <h3>Windows</h3>
+        <p>{{ t.download.windows.systems }}</p>
+        <a class="button" href="{{ file }}sielto-app-windows-setup.exe">{{ t.download.windows.button }}</a>
+        <p>{{ t.download.windows.hint }}</p>
+        <ul><li><a href="{{ file }}sielto-app-windows.zip">{{ t.download.portable }} (.zip)</a></li></ul>
+      </div>
+      <div class="card">
+        <h3>Linux</h3>
+        <p>{{ t.download.linux.systems }}</p>
+        <a class="button" href="{{ file }}sielto-app_amd64.deb">Debian, Ubuntu, Mint (.deb)</a>
+        <p>{{ t.download.linux.hint }}<br><code><span>sudo apt install</span> <span>./sielto-app_amd64.deb</span></code></p>
+        <ul>
+          <li><a href="{{ file }}sielto-app-x86_64.rpm">Fedora (.rpm)</a></li>
+          <li><a href="{{ file }}sielto-app-x86_64.AppImage">{{ t.download.linux.others }} (.AppImage)</a></li>
+          <li><a href="{{ file }}sielto-app-linux-x64.tar.gz">{{ t.download.portable }} (.tar.gz)</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="after"><a href="https://github.com/edvigsmirnov/sielto-app#install">{{ t.download.details }}</a> · <a href="{{ site.releases }}">{{ t.download.versions }}</a></p>
+  </section>
+</main>
+<footer>
+  <div class="width">
+    <ul>
+      <li><a href="https://github.com/edvigsmirnov/sielto-app/blob/main/MANUAL.md">{{ t.footer.manual }}</a></li>
+      <li><a href="https://github.com/edvigsmirnov/sielto-app/discussions">{{ t.footer.discussions }}</a></li>
+      <li><a href="mailto:sieltoapp@gmail.com">sieltoapp@gmail.com</a></li>
+      <li><a href="{{ page.home }}privacy">{{ t.privacy.policy }}</a></li>
+      <li><a href="https://github.com/edvigsmirnov/sielto-app">{{ t.footer.source }}</a></li>
+    </ul>
+    <p>{{ t.footer.about }}</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+language: Sprache
+title: "Sielto: ein einfacher Ort für komplizierte Finanzen"
+description: Planen Sie, was Sie zahlen müssen, und sehen Sie, was Sie wirklich ausgeben können. Eine Budget-App für Android, Windows und Linux, ohne Konto und ohne Tracking.
+motto: Ein einfacher Ort für komplizierte Finanzen
+promise: Planen Sie, was Sie zahlen müssen, und sehen Sie, was Sie wirklich ausgeben können.
+
+screens:
+  computer: "Sielto am Computer: die Übersicht mit 1.186,90 € noch verfügbar, der Feed mit den Zahlungen und der Kalender nebeneinander."
+  phone: "Sielto auf dem Handy: die Übersicht mit 1.186,90 € noch verfügbar."
+
+answer:
+  title: Wie viel kann ich wirklich ausgeben?
+  text: "Sielto nimmt das Geld, das Sie haben, zieht alles Geplante ab, auch die Rechnungen am Monatsende, und zeigt, was übrig bleibt. Die App verbindet sich nicht mit Ihrer Bank: Alle Beträge tragen Sie selbst ein."
+
+views:
+  title: Sehen, wohin das Geld geht
+  items:
+    - screen: phone-feed
+      title: Feed
+      text: Alle Zahlungen und Einnahmen nach Datum, vergangene und geplante. Eine rote Linie zeigt, wo das Geld ausgehen würde.
+      alt: "Der Feed: Zahlungen nach Datum, die bezahlten mit gefülltem Kreis."
+    - screen: phone-calendar
+      title: Kalender
+      text: Tag, Woche, Monat und Jahr, mit markierten Wochenenden und Tagen mit hohen Ausgaben. Die Feiertage von 204 Ländern sind enthalten.
+      alt: "Der Kalender: ein Monat mit Einnahmen in Grün und Ausgaben in Rot an jedem Tag."
+    - screen: phone-analytics
+      title: Auswertung
+      text: Wofür das Geld ausgegeben wurde, nach Kategorie oder Name, für jeden Zeitraum.
+      alt: "Die Auswertung: ein Ringdiagramm der Ausgaben nach Kategorie, mit der Miete als größtem Teil."
+
+types:
+  title: Drei Arten zu planen
+  text: Jedes Budget hat seinen eigenen Bereich. So vermischen sich Haushalt, Reise und freiberufliche Arbeit nicht.
+  items:
+    - title: Regelmäßiges Einkommen
+      text: Für einen Haushalt mit Gehalt oder Stipendium. Geplant wird von einem Zahltag bis zum nächsten.
+    - title: Geldfluss
+      text: Für unregelmäßige Einnahmen oder Erspartes. Tragen Sie ein, wie viel Geld Sie jetzt haben, und sehen Sie, wie weit es reicht.
+    - title: Budget
+      text: Für eine Reise, eine Renovierung oder ein anderes Ziel. Legen Sie einen Betrag, ein Datum oder beides fest und sehen Sie, ob Sie im Rahmen bleiben.
+
+privacy:
+  title: Ihr Geld, Ihr Gerät
+  policy: Datenschutzerklärung
+  items:
+    - title: Kein Konto
+      text: Keine E-Mail-Adresse, keine Telefonnummer, keine Werbung und kein Tracking. Selbst Ihr Name ist freiwillig.
+    - title: Verschlüsselt und offline
+      text: Alles liegt in einer verschlüsselten Datenbank auf Ihrem Gerät. Die App lässt sich mit PIN oder Biometrie sperren.
+    - title: Geteilt nur auf Wunsch
+      text: Ein Cloud-Bereich wird zwischen Ihren Geräten und den Personen synchronisiert, die Sie einladen. Diese Bereiche kann der Server lesen.
+
+download:
+  title: Herunterladen
+  text: Auf Deutsch, Englisch und Russisch. Kostenlos für jede nicht kommerzielle Nutzung.
+  portable: Ohne Installation
+  details: Installation im Detail (Englisch)
+  versions: Alle Versionen
+  android:
+    systems: Android 7 oder neuer
+    button: Für Android laden
+    hint: Wenn Android meldet, dass der Browser keine Apps installieren darf, öffnen Sie die angebotenen Einstellungen und erlauben Sie es.
+  windows:
+    systems: Windows 10 und 11
+    button: Für Windows laden
+    hint: "Wenn Windows „Der Computer wurde durch Windows geschützt“ anzeigt, wählen Sie <b>Weitere Informationen</b> und dann <b>Trotzdem ausführen</b>. Sielto hat kein kostenpflichtiges Signaturzertifikat."
+  linux:
+    systems: "64-Bit-Systeme mit Intel oder AMD: Ubuntu 22.04, Mint 21, Debian 12, Fedora 36 oder neuer"
+    hint: "Führen Sie dann im Ordner mit der Datei aus:"
+    others: Andere Systeme
+
+footer:
+  manual: Handbuch (Englisch)
+  discussions: Fragen und Ideen
+  source: Quellcode
+  about: Entwickelt von Edvig Smirnov. „Sielto“ bedeutet in einem italienischen Dialekt „ausgewählt“.

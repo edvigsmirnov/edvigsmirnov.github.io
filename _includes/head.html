@@ -1,0 +1,22 @@
+{%- comment %} The address of the page below its language's start page: empty for the start page itself. {% endcomment -%}
+{%- if page.name == "privacy.md" %}{% assign address = "privacy" %}{% else %}{% assign address = "" %}{% endif -%}
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ include.title }}</title>
+  {%- if include.description %}
+  <meta name="description" content="{{ include.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ include.title }}">
+  <meta property="og:description" content="{{ include.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.home }}">
+  <meta property="og:image" content="{{ site.url }}/img/share.png">
+  <meta property="og:image:alt" content="Sielto">
+  {%- endif %}
+  <link rel="canonical" href="{{ site.url }}{{ page.home }}{{ address }}">
+  {%- for language in site.languages %}
+  <link rel="alternate" hreflang="{{ language.code }}" href="{{ site.url }}{{ language.home }}{{ address }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ address }}">
+  <link rel="icon" href="/img/icon.png">
+  <link rel="stylesheet" href="/style.css">

@@ -1,0 +1,8 @@
+{%- if page.name == "privacy.md" %}{% assign address = "privacy" %}{% else %}{% assign address = "" %}{% endif -%}
+<nav class="languages" aria-label="{{ site.data[page.lang].language }}">
+  {%- for language in site.languages %}
+  {%- unless language.code == page.lang %}
+  <a href="{{ language.home }}{{ address }}" lang="{{ language.code }}" hreflang="{{ language.code }}">{{ language.name }}</a>
+  {%- endunless %}
+  {%- endfor %}
+</nav>

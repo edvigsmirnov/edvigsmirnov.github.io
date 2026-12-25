@@ -1,0 +1,5 @@
+{%- assign path = "/img/" | append: page.lang | append: "/" | append: include.name -%}
+<picture{% if include.class %} class="{{ include.class }}"{% endif %}>
+  <source media="(prefers-color-scheme: dark)" srcset="{{ path }}-dark.webp">
+  <img src="{{ path }}-light.webp" width="{{ include.width }}" height="{{ include.height }}" {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} alt="{{ include.alt }}">
+</picture>
